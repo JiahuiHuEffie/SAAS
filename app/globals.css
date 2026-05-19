@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 222 58% 5%;
+  --foreground: 210 40% 98%;
+  --card: 221 45% 8%;
+  --card-foreground: 210 40% 98%;
+  --primary: 190 96% 58%;
+  --primary-foreground: 222 58% 6%;
+  --secondary: 231 35% 15%;
+  --secondary-foreground: 210 40% 96%;
+  --muted: 222 30% 13%;
+  --muted-foreground: 215 18% 70%;
+  --accent: 262 82% 65%;
+  --accent-foreground: 210 40% 98%;
+  --border: 220 28% 19%;
+  --input: 220 28% 19%;
+  --ring: 190 96% 58%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at 18% 12%, rgba(34, 211, 238, 0.12), transparent 26rem),
+    radial-gradient(circle at 78% 18%, rgba(139, 92, 246, 0.12), transparent 25rem),
+    linear-gradient(180deg, #050816 0%, #080b1a 48%, #050816 100%);
+  color: hsl(var(--foreground));
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: rgba(34, 211, 238, 0.28);
+}
+
+.grid-mask {
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to bottom, black, transparent 80%);
+}
+
+.earth-glow {
+  background:
+    radial-gradient(circle at 45% 35%, rgba(34, 211, 238, 0.7), transparent 11%),
+    radial-gradient(circle at 56% 58%, rgba(20, 184, 166, 0.42), transparent 14%),
+    radial-gradient(circle at 35% 62%, rgba(59, 130, 246, 0.44), transparent 17%),
+    radial-gradient(circle at 50% 50%, rgba(12, 24, 56, 0.95), rgba(3, 7, 18, 0.98) 64%, rgba(34, 211, 238, 0.42) 69%, transparent 71%);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
